@@ -1,0 +1,17 @@
+﻿  Chess Engine.cpp
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(76,34): warning C4834: discarding return value of function with [[nodiscard]] attribute
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(76,86): warning C4834: discarding return value of function with [[nodiscard]] attribute
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(77,36): warning C4834: discarding return value of function with [[nodiscard]] attribute
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(77,92): warning C4834: discarding return value of function with [[nodiscard]] attribute
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(78,35): warning C4834: discarding return value of function with [[nodiscard]] attribute
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(78,88): warning C4834: discarding return value of function with [[nodiscard]] attribute
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(79,34): warning C4834: discarding return value of function with [[nodiscard]] attribute
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(79,86): warning C4834: discarding return value of function with [[nodiscard]] attribute
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(80,36): warning C4834: discarding return value of function with [[nodiscard]] attribute
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(80,92): warning C4834: discarding return value of function with [[nodiscard]] attribute
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(81,35): warning C4834: discarding return value of function with [[nodiscard]] attribute
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(81,88): warning C4834: discarding return value of function with [[nodiscard]] attribute
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(90,13): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(91,13): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(349,42): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  Chess Engine.vcxproj -> C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\x64\Debug\Chess Engine.exe

@@ -1,0 +1,117 @@
+﻿  Chess Engine.cpp
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(10,42): error C2440: '<function-style-cast>': cannot convert from 'initializer list' to 'sf::VideoMode'
+      C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(10,42):
+      'sf::VideoMode::VideoMode': no overloaded function could convert all the argument types
+          C:\Users\Lenovo\Desktop\Work & Projects\SFML-3.0.2\include\SFML\Window\VideoMode.hpp(61,5):
+          could be 'sf::VideoMode::VideoMode(sf::Vector2u,unsigned int)'
+              C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(10,42):
+              'sf::VideoMode::VideoMode(sf::Vector2u,unsigned int)': cannot convert argument 1 from 'int' to 'sf::Vector2u'
+                  C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(10,43):
+                  'sf::Vector2<unsigned int>::Vector2': no overloaded function could convert all the argument types
+                      C:\Users\Lenovo\Desktop\Work & Projects\SFML-3.0.2\include\SFML\System\Vector2.hpp(205,1):
+                      could be 'sf::Vector2<unsigned int>::Vector2(sf::Vector2<unsigned int> &&)'
+                          C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(10,43):
+                          'sf::Vector2<unsigned int>::Vector2(sf::Vector2<unsigned int> &&)': cannot convert argument 1 from 'int' to 'sf::Vector2<unsigned int> &&'
+                              C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(10,43):
+                              Reason: cannot convert from 'int' to 'sf::Vector2<unsigned int>'
+                              C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(10,43):
+                              Conversion requires a second user-defined-conversion operator or constructor
+                      C:\Users\Lenovo\Desktop\Work & Projects\SFML-3.0.2\include\SFML\System\Vector2.hpp(205,1):
+                      or       'sf::Vector2<unsigned int>::Vector2(const sf::Vector2<unsigned int> &)'
+                          C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(10,43):
+                          'sf::Vector2<unsigned int>::Vector2(const sf::Vector2<unsigned int> &)': cannot convert argument 1 from 'int' to 'const sf::Vector2<unsigned int> &'
+                              C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(10,43):
+                              Reason: cannot convert from 'int' to 'const sf::Vector2<unsigned int>'
+                              C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(10,43):
+                              Conversion requires a second user-defined-conversion operator or constructor
+                      C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(10,43):
+                      while trying to match the argument list '(int)'
+          C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(10,42):
+          while trying to match the argument list '(int, int)'
+  
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(10,28): error C2665: 'sf::RenderWindow::RenderWindow': no overloaded function could convert all the argument types
+      C:\Users\Lenovo\Desktop\Work & Projects\SFML-3.0.2\include\SFML\Graphics\RenderWindow.hpp(206,1):
+      could be 'sf::RenderWindow::RenderWindow(sf::RenderWindow &&)'
+          C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(10,28):
+          'sf::RenderWindow::RenderWindow(sf::RenderWindow &&)': cannot convert argument 1 from 'const char [16]' to 'sf::RenderWindow &&'
+              C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(10,54):
+              Reason: cannot convert from 'const char [16]' to 'sf::RenderWindow'
+      C:\Users\Lenovo\Desktop\Work & Projects\SFML-3.0.2\include\SFML\Graphics\RenderWindow.hpp(206,1):
+      or       'sf::RenderWindow::RenderWindow(const sf::RenderWindow &)'
+          C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(10,28):
+          'sf::RenderWindow::RenderWindow(const sf::RenderWindow &)': cannot convert argument 1 from 'const char [16]' to 'const sf::RenderWindow &'
+              C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(10,54):
+              Reason: cannot convert from 'const char [16]' to 'const sf::RenderWindow'
+      C:\Users\Lenovo\Desktop\Work & Projects\SFML-3.0.2\include\SFML\Graphics\RenderWindow.hpp(127,5):
+      or       'sf::RenderWindow::RenderWindow(sf::WindowHandle,const sf::ContextSettings &)'
+          C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(10,28):
+          'sf::RenderWindow::RenderWindow(sf::WindowHandle,const sf::ContextSettings &)': cannot convert argument 1 from 'const char [16]' to 'sf::WindowHandle'
+              C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(10,54):
+              Types pointed to are unrelated; conversion requires reinterpret_cast, C-style cast or parenthesized function-style cast
+      C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(10,28):
+      while trying to match the argument list '(const char [16])'
+  
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(25,10): error C2660: 'sf::Transformable::setScale': function does not take 2 arguments
+      C:\Users\Lenovo\Desktop\Work & Projects\SFML-3.0.2\include\SFML\Graphics\Transformable.hpp(98,10):
+      see declaration of 'sf::Transformable::setScale'
+      C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(25,10):
+      while trying to match the argument list '(float, float)'
+  
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(28,10): error C2660: 'sf::Transformable::setPosition': function does not take 2 arguments
+      C:\Users\Lenovo\Desktop\Work & Projects\SFML-3.0.2\include\SFML\Graphics\Transformable.hpp(70,10):
+      see declaration of 'sf::Transformable::setPosition'
+      C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(28,10):
+      while trying to match the argument list '(int, int)'
+  
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(36,19): error C2512: 'sf::Event': no appropriate default constructor available
+      C:\Users\Lenovo\Desktop\Work & Projects\SFML-3.0.2\include\SFML\Window\Event.hpp(47,7):
+      see declaration of 'sf::Event'
+  
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(37,23): error C2660: 'sf::WindowBase::pollEvent': function does not take 1 arguments
+      C:\Users\Lenovo\Desktop\Work & Projects\SFML-3.0.2\include\SFML\Window\WindowBase.hpp(226,40):
+      see declaration of 'sf::WindowBase::pollEvent'
+      C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(37,23):
+      while trying to match the argument list '(sf::Event)'
+  
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(38,23): error C2039: 'type': is not a member of 'sf::Event'
+      C:\Users\Lenovo\Desktop\Work & Projects\SFML-3.0.2\include\SFML\Window\Event.hpp(47,7):
+      see declaration of 'sf::Event'
+  
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(42,23): error C2039: 'type': is not a member of 'sf::Event'
+      C:\Users\Lenovo\Desktop\Work & Projects\SFML-3.0.2\include\SFML\Window\Event.hpp(47,7):
+      see declaration of 'sf::Event'
+  
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(43,27): error C2039: 'mouseButton': is not a member of 'sf::Event'
+      C:\Users\Lenovo\Desktop\Work & Projects\SFML-3.0.2\include\SFML\Window\Event.hpp(47,7):
+      see declaration of 'sf::Event'
+  
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(43,60): error C2039: 'Left': is not a member of 'sf::Mouse'
+      C:\Users\Lenovo\Desktop\Work & Projects\SFML-3.0.2\include\SFML\Window\Mouse.hpp(43,11):
+      see declaration of 'sf::Mouse'
+  
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(43,60): error C2065: 'Left': undeclared identifier
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(57,23): error C2039: 'type': is not a member of 'sf::Event'
+      C:\Users\Lenovo\Desktop\Work & Projects\SFML-3.0.2\include\SFML\Window\Event.hpp(47,7):
+      see declaration of 'sf::Event'
+  
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(58,27): error C2039: 'mouseButton': is not a member of 'sf::Event'
+      C:\Users\Lenovo\Desktop\Work & Projects\SFML-3.0.2\include\SFML\Window\Event.hpp(47,7):
+      see declaration of 'sf::Event'
+  
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(58,60): error C2039: 'Left': is not a member of 'sf::Mouse'
+      C:\Users\Lenovo\Desktop\Work & Projects\SFML-3.0.2\include\SFML\Window\Mouse.hpp(43,11):
+      see declaration of 'sf::Mouse'
+  
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(58,60): error C2065: 'Left': undeclared identifier
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(67,26): error C2660: 'sf::Transformable::setPosition': function does not take 2 arguments
+      C:\Users\Lenovo\Desktop\Work & Projects\SFML-3.0.2\include\SFML\Graphics\Transformable.hpp(70,10):
+      see declaration of 'sf::Transformable::setPosition'
+      C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(67,26):
+      while trying to match the argument list '(int, int)'
+  
+C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(87,26): error C2660: 'sf::Transformable::setPosition': function does not take 2 arguments
+      C:\Users\Lenovo\Desktop\Work & Projects\SFML-3.0.2\include\SFML\Graphics\Transformable.hpp(70,10):
+      see declaration of 'sf::Transformable::setPosition'
+      C:\Users\Lenovo\Desktop\Work & Projects\Quant\cpp_projects\Chess Engine\Chess Engine\Chess Engine.cpp(87,26):
+      while trying to match the argument list '(int, int)'
+  
